@@ -20,7 +20,9 @@
 
 ## Me in the team.
 
-My role is ...
-I am working on ...
+My role is the developer.
+I am working on
 
 ## Work
+For the assignment, Team_React is going to use Full MVC Solution.
+I set up the entire solution and uploaded it to our repo.
