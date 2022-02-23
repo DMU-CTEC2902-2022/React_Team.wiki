@@ -9,5 +9,5 @@
 *
 
 ## Work progress
-For the assignment, Team_React is going to use Full MVC Solution.
-I set up the entire solution and uploaded it to our repo.
+* For the assignment, Team_React is going to use Full MVC Solution.
+* I set up the entire solution and uploaded it to our repo.
