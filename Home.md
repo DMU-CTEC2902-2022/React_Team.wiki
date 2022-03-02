@@ -11,6 +11,12 @@
 * Student able to register for a course
 * Place adverts anywhere on the website
 
+## Related finished projects
+* <a href="https://www.buckscollegegroup.ac.uk/computing-and-it">Example 1</a>
+* <a href="https://cwa.ac.uk/courses">Example 2</a>
+* <a href="https://leicestercollege.ac.uk/courses/subjects/computing/">Example 3</a>
+* <a href="https://www.nottinghamcollege.ac.uk/study/courses?query=&subjectAreaTypes%5B0%5D=fe&subjectAreaTypes%5B1%5D=other&index=subjectAreas">Example 4</a>
+
 ## Work to do!
 ### User
 - User is able to go to the website
@@ -27,15 +33,15 @@ submissions (i.e. the code/documentation you push into your group’s GitHub rep
 
 ### Systems Analyst / Coordinator role
 This role is a mixture of Information Systems Analyst and Project Manager. They will be 
-responsible both for analysing, modelling, designing the system and assign new issues to a 
+responsible both for analyzing, modeling, designing the system, and assigning new issues to a 
 developer. They will be in charge of keeping the project information in GitHub neat and tidy. 
 Documentation such as requirements, design (i.e. UI diagram, use case diagram, UML 
-diagram etc.) and test plan will need to match the system. These are required by the 
+diagram, etc.), and test plan will need to match the system. These are required by the 
 developers who need to keep their work in line with each planned content presented in the 
 documentation. While this role won’t require much code to be written, the code by the 
-developer is expected to be analysed and understood by those taking up the role (i.e. 
+developer is expected to be analyzed and understood by those taking up the role (i.e. 
 Systems analyst/coordinator). The systems analyst/coordinator will need to link 
-development to the plan and other documentatio
+development to the plan and other documentation
 
 ### Developer role
 Developers should take ownership of resolving one or more issues (requirements or ideas 
@@ -45,8 +51,8 @@ some of their code by pushing some modifications back into the repository; the d
 can assign issues from incomplete tasks to fellow developers. Their code should interface 
 elegantly with the parts of the system owned by other developers. Their classes should 
 follow designs (created by Systems Analyst / Coordinators) and adhere to OO principles 
-(e.g. encapsulation, inheritance and perhaps polymorphism). Their code should be clean 
-and easy to maintain, robust, handle errors properly and be easy to deploy. Various tests 
+(e.g. encapsulation, inheritance, and perhaps polymorphism). Their code should be clean 
+and easy to maintain, robust, handle errors properly, and be easy to deploy. Various tests 
 should be carried out on all written methods or functions in the code.
 
 
