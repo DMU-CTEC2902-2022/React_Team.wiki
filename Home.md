@@ -9,7 +9,7 @@
 * Create a website that is going to display information (college, courses). Also, it allows selecting those courses.
 * Display info about modules (Module code, Module title, Module description, and Module contents) and associated staff.
 * Student able to register for a course
-* Place adverts
+* Place adverts anywhere on the website
 
 ## Work to do!
 ### User
