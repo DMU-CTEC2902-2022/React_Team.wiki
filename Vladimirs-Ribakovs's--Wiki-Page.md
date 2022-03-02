@@ -4,6 +4,13 @@
 ## Me in the team
 * Vladimirs Ribakovs (Vlad) P2601563
 * My role is the developer.
+
+### Tasks
+* Create a website that is going to display information (college, courses). Also, it allows selecting those courses.
+* Display info about modules (Module code, Module title, Module description, and Module contents) and associated staff.
+* Student able to register for a course
+* Place adverts anywhere on the website
+
 ### My work to do:
 * 
 *
