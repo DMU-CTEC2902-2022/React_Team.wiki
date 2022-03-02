@@ -12,10 +12,10 @@
 * Place adverts anywhere on the website
 
 ## Related finished projects
-* <a href="https://www.buckscollegegroup.ac.uk/computing-and-it">Example 1</a>
-* <a href="https://cwa.ac.uk/courses">Example 2</a>
-* <a href="https://leicestercollege.ac.uk/courses/subjects/computing/">Example 3</a>
-* <a href="https://www.nottinghamcollege.ac.uk/study/courses?query=&subjectAreaTypes%5B0%5D=fe&subjectAreaTypes%5B1%5D=other&index=subjectAreas">Example 4</a>
+* <a href="https://www.buckscollegegroup.ac.uk/computing-and-it" target="_blank">Example 1</a>
+* <a href="https://cwa.ac.uk/courses" target="_blank">Example 2</a>
+* <a href="https://leicestercollege.ac.uk/courses/subjects/computing/" target="_blank">Example 3</a>
+* <a href="https://www.nottinghamcollege.ac.uk/study/courses?query=&subjectAreaTypes%5B0%5D=fe&subjectAreaTypes%5B1%5D=other&index=subjectAreas" target="_blank">Example 4</a>
 
 ## Work to do!
 ### User
