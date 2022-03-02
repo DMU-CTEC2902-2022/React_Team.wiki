@@ -7,10 +7,12 @@
 * <a href="https://vle.dmu.ac.uk/bbcswebdav/pid-5687216-dt-content-rid-11305925_1/courses/CTEC2902_2122_520/CTEC2902_Assignment_2_2021-2022%281%29.pdf">More info</a>
 
 ## Project about
-* Create a website that is going to display information (college, courses). Also, it allows selecting those courses.
-* Display info about modules (Module code, Module title, Module description, and Module contents) and associated staff.
-* Student able to register for a course
-* Place adverts anywhere on the website
+* For this assessment, you will build an MVC project in groups of 3, with allocated roles. Using the 
+lab work, you will create a web-based system using the project brief below. All group members 
+are required to interact with their GitHub Repositories.
+* The Project Brief is written in a vague way that customers use when they first approach 
+developers. The first thing is to retrieve the requirements from the brief and add them to your 
+team’s repository, which will be created once the groups are finalised.
 
 ## Related finished projects
 * <a href="https://www.buckscollegegroup.ac.uk/computing-and-it" target="_blank">Example 1</a>
