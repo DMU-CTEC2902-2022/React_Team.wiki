@@ -26,7 +26,7 @@
 * <a href="">Olaf Waberski</a>
 ### Developer role
 * <a href="https://github.com/vovafish">Vladimirs Ribakovs</a>
-* <a href="reegan Hodges"></a>
+* <a href=""></a>
 
 
 
