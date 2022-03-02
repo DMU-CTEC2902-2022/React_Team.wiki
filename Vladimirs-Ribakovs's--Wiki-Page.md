@@ -12,7 +12,7 @@
 * Place adverts anywhere on the website
 
 ### My work to do:
-* 
+* Create Home/About/Contact Us Pages
 *
 ### Responsibilities
 * Create a website (Inspired by the examples).
