@@ -12,7 +12,8 @@
 * Place adverts anywhere on the website
 
 ### My work to do:
-* Create Home/About/Contact Us Pages
+* Create design and structure for Home/About/Contact Us Pages
+* Working with the Login and Register pages e.g. create design, functionality, and connection to the database.
 *
 ### Responsibilities
 * Create a website (Inspired by the examples).
