@@ -4,7 +4,8 @@ Hi I'm Olaf and this wiki will explain my tasks and role for assignment 2
 
 ## role in the team
 * My role is systems analyst.
-  This role involves designing the system including the UI, use cases, uml Diagrams and test plan.
+  
+This role involves designing the system including the UI, use cases, uml Diagrams and test plan.
   I will also be giving the team members with developer roles tasks to accomplish towards building the application
 ### My Tasks to do:
 * Initial documentation
