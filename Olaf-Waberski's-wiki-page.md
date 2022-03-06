@@ -16,6 +16,10 @@ I will also be giving the team members with developer roles tasks to accomplish 
 
 
 
+
 ## progress of work
 * currently setting up the initial documentation by laying out a rough design for the user interface and how the page navigation will be mapped out.
 * designing the UML diagram
+* Uml Draft 
+![MvcProjectUmlDraft](https://user-images.githubusercontent.com/98946279/156933659-05b738fd-8240-4d49-bbde-34cd07853d61.png)
+
