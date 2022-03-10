@@ -62,7 +62,7 @@ should be carried out on all written methods or functions in the code.
 
 ## Team Roles
 ### Systems Analyst / Coordinator role
-* <a href="">Olaf Waberski</a>
+* <a href="https://github.com/Nilfgardian">Olaf Waberski</a>
 ### Developer role
 * <a href="https://github.com/vovafish">Vladimirs Ribakovs</a>
 * <a href="https://github.com/regman01">Reegan Hodges</a>
