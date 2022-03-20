@@ -38,4 +38,24 @@
     <td>To set up the entire solution and uploaded it to our repo.</td>
     <td>✔</td>
   </tr>
+  <tr>
+    <td>Create fully About Page</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Create fully Main Page</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Create fully Contact Page</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Create testing for all the functionality</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Import and maintain JS script to upload video from Youtube</td>
+    <td>✔</td>
+  </tr>
 </table>
