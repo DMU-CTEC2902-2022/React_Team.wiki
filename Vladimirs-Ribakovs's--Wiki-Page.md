@@ -27,3 +27,18 @@
 ## Work progress
 * For the assignment, Team_React is going to use Full MVC Solution.
 * I set up the entire solution and uploaded it to our repo.
+* 
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+  </tr>
+</table>
