@@ -2,7 +2,7 @@
 - This wiki page is related to the CTEC2902_2122_520 Advanced Programming specifically to the 2nd assignment.
 
 ## Me in the team
-* Vladimirs Ribakovs (Vlad) P2601563
+* Vladimirs Ribakovs (Vlad) P2601563 <a href="https://github.com/vovafish">@vovafish</a>
 * My role is the developer.
 
 ### Tasks
@@ -13,8 +13,9 @@
 
 ### My work to do:
 * Create design and structure for Home/About/Contact Us Pages
-* Working with the Login and Register pages e.g. create design, functionality, and connection to the database.
-*
+* Established connection to the DB and maintain it
+* Create a page to populate all the data about courses
+
 ### Responsibilities
 * Create a website (Inspired by the examples).
 * Maintain and support that website.
