@@ -24,21 +24,18 @@
 * Creating code readable, making comments for better understanding, and following the DRY principle
 * Creating testing for anything within the project to make sure it's going to work in the real project.
 
-## Work progress
-* For the assignment, Team_React is going to use Full MVC Solution.
-* I set up the entire solution and uploaded it to our repo.
-* 
+## Work done so far!
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th>
+    <th>Task</th>
+    <th>Progress</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
+    <td>For the assignment, Team_React is going to use Full MVC Solution.</td>
+    <td>✔</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
+    <td>To set up the entire solution and uploaded it to our repo.</td>
+    <td>✔</td>
   </tr>
 </table>
