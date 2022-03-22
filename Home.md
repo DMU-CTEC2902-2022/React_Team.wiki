@@ -65,6 +65,6 @@ should be carried out on all written methods or functions in the code.
 * <a href="https://github.com/vovafish">Vladimirs Ribakovs</a>
 * <a href="https://github.com/regman01">Reegan Hodges</a>
 
-##Project Documentation 
+## Project Documentation 
 ###
 
