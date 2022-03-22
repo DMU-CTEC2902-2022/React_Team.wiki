@@ -66,5 +66,6 @@ should be carried out on all written methods or functions in the code.
 * <a href="https://github.com/regman01">Reegan Hodges</a>
 
 ## Project Documentation 
-###
+### Usecase
+![MvcUseCase](https://user-images.githubusercontent.com/98946279/159503369-2338edac-d763-43e2-8f90-17caf4be2053.PNG)
 
