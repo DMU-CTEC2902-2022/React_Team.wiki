@@ -1,4 +1,4 @@
-# Welcome to the React_Team wiki!
+# Welcome to the React_-Team wiki!
 
 ## Deadlines
 * GitHub Group Repository Setup - Week 19 Lab Sessions
@@ -58,8 +58,6 @@ follow designs (created by Systems Analyst / Coordinators) and adhere to OO prin
 and easy to maintain, robust, handle errors properly, and be easy to deploy. Various tests 
 should be carried out on all written methods or functions in the code.
 
-
-
 ## Team Roles
 ### Systems Analyst / Coordinator role
 * <a href="https://github.com/Nilfgardian">Olaf Waberski</a>
@@ -67,5 +65,6 @@ should be carried out on all written methods or functions in the code.
 * <a href="https://github.com/vovafish">Vladimirs Ribakovs</a>
 * <a href="https://github.com/regman01">Reegan Hodges</a>
 
-
+##Project Documentation 
+###
 
