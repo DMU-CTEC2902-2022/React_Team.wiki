@@ -6,7 +6,7 @@ Here we have the documentation produced my the system analyst for use by the dev
 
 Usecase diagram showing the interactions of the actors with the system.
 ### Class UML
-![MvcProjectUmlDraft ](https://user-images.githubusercontent.com/98946279/159503903-6339b835-ee59-4508-8d7b-437924a4b3fa.png)
+![ClassUML](https://user-images.githubusercontent.com/98946279/159789147-3d94257e-e3e7-4f86-a7d7-e7fe26c6e931.png)
 
 UML depicting the classes,methods and attributes within the system.
 ### Navigation 
