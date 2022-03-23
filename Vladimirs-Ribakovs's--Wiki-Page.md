@@ -59,4 +59,8 @@
     <td>Import and maintain JS script to upload video from Youtube</td>
     <td>✔</td>
   </tr>
+  <tr>
+    <td>Create a course page where is going to be populated all the available courses with a unique ID</td>
+    <td></td>
+  </tr>
 </table>
