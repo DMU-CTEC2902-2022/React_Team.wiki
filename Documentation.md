@@ -13,3 +13,4 @@ UML depicting the classes,methods and attributes within the system.
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/159504202-c4e13179-05b0-4660-8ae4-103ec7ba3dcd.png)
 ### ERD
 ![MvcProjectERD](https://user-images.githubusercontent.com/98946279/159506523-f2eae87d-08d8-45ef-ad2d-346f8401b302.png)
+The ERD shows the relationshops between objects and the attributes contained within them 
