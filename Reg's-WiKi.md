@@ -1,9 +1,8 @@
 Hello, 
 
 I am Reg(Reegan)
-
+My P-number is P2598200
 I am one of the Developers for this project
-
 I will be coding and building the database
 
 To do
@@ -13,5 +12,5 @@ To do
 - creating the back-end.
 - connect the back end to the front end using the middle layer.
 
-We will do this using an MVC solution, my particular role has been to work on the login and registration pages, so far the front end for these pages are looking pretty good.  
+We will do this using an MVC solution, my particular role has been to work on the login and registration pages, so far the front end for these pages are looking pretty good, just having a few issues with pushing, still looking into this.  
 
