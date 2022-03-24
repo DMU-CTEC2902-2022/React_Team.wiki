@@ -24,8 +24,7 @@ I will also be giving the team members with developer roles tasks to accomplish 
 * ERD
 
 
-![MvcProjectUmlDraft](https://user-images.githubusercontent.com/98946279/156933659-05b738fd-8240-4d49-bbde-34cd07853d61.png)
-![MVC project UI nav](https://user-images.githubusercontent.com/98946279/157490951-3569b550-22f7-49a8-9afd-243bb41837c8.png)
+
 
 
 
