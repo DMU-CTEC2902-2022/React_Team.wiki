@@ -1,7 +1,7 @@
 Hello, 
 
-I am Reg(Reegan)
-My P-number is P2598200
+I am Reg(Reegan),
+My P-number is P2598200,
 I am one of the Developers for this project
 I will be coding and building the database
 
