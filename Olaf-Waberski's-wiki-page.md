@@ -8,12 +8,8 @@ Hi I'm Olaf and this wiki will explain my tasks and role for assignment 2
 This role involves designing the system including the UI, use cases, uml Diagrams and test plan.
 I will also be giving the team members with developer roles tasks to accomplish towards building the application.
 ### My Tasks to do:
-* Initial documentation
-*  UI Diagram
-* Use Case Diagram
-
 * Test Plan
-
+* flow diagram
 
 
 
@@ -22,6 +18,8 @@ I will also be giving the team members with developer roles tasks to accomplish 
 *  UML clas diagram
 *  Use Case Diagram draft
 * ERD
+* Navigation and UI 
+
 
 
 
