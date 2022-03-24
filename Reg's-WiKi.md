@@ -1,7 +1,9 @@
 Hello, 
 
 I am Reg(Reegan)
+
 I am one of the Developers for this project
+
 I will be coding and building the database
 
 To do
