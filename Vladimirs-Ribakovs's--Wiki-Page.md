@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td>Create testing for all the functionality</td>
-    <td></td>
+    <td>✔</td>
   </tr>
   <tr>
     <td>Import and maintain JS script to upload video from Youtube</td>
