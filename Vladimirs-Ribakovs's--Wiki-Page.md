@@ -41,15 +41,15 @@
   </tr>
   <tr>
     <td>Create fully About Page</td>
-    <td></td>
+    <td>✔</td>
   </tr>
   <tr>
     <td>Create fully Main Page</td>
-    <td></td>
+    <td>✔</td>
   </tr>
   <tr>
     <td>Create fully Contact Page</td>
-    <td></td>
+    <td>✔</td>
   </tr>
   <tr>
     <td>Create testing for all the functionality</td>
@@ -61,6 +61,6 @@
   </tr>
   <tr>
     <td>Create a course page where is going to be populated all the available courses with a unique ID</td>
-    <td></td>
+    <td>✔</td>
   </tr>
 </table>
