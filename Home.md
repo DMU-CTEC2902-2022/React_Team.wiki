@@ -14,6 +14,9 @@ are required to interact with their GitHub Repositories.
 developers. The first thing is to retrieve the requirements from the brief and add them to your 
 team’s repository, which will be created once the groups are finalised.
 
+##Project vision
+At the end of development our group should have produced a web application capable of presenting general information about the college as courses and modules available 
+
 ## Related finished projects
 * <a href="https://www.buckscollegegroup.ac.uk/computing-and-it" target="_blank">Example 1</a>
 * <a href="https://cwa.ac.uk/courses" target="_blank">Example 2</a>
@@ -29,6 +32,11 @@ team’s repository, which will be created once the groups are finalised.
 - Able to register for a specific course by inserting their details.
 ### Admin
 - Be able to place adverts on each page
+- create accounts for staff
+
+### Staff
+- staff are able to login into their account via premade login and password set up by the system Admin
+- Can view what modules they are teaching
 
 ## Available roles for this project
 * There are two roles you can take for the project. You will be marked individually on your 
