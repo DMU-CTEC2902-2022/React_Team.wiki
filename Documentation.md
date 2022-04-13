@@ -1,6 +1,7 @@
 # Welcome to Documentation page
 Here we have the documentation produced my the system analyst for use by the developers to create the system
 ## Project Documentation 
+### System vision
 ### Usecase
 ![Annotation 2022-04-13 210322](https://user-images.githubusercontent.com/98946279/163261188-9402ce10-5fbe-4569-966a-ca19afbd7e99.png)
 Use case diagram showing the interactions of the actors with the system. Here it is shown that Student user will be able to view courses available, then view what modules are part of each course. Users can also apply for available courses by registration on the website and then logging in  
@@ -8,9 +9,10 @@ Admin staff will be able to manually add courses and the modules belonging to th
 ### Class UML
 ![ClassUML](https://user-images.githubusercontent.com/98946279/159789147-3d94257e-e3e7-4f86-a7d7-e7fe26c6e931.png)
 
-UML depicting the classes,methods and attributes within the system.
+UML depicting the classes, methods and attributes within the system.
 ### Navigation 
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/159504202-c4e13179-05b0-4660-8ae4-103ec7ba3dcd.png)
+The navigation graph is used to show the basic "happy path" users should follow to navigate and interact with the website. all users will start of on the home page as this is the set default starting page for the website.
 ### ERD
 ![MvcProjectERDv2](https://user-images.githubusercontent.com/98946279/163262376-c39501a8-fc1e-419a-9f0c-206808655f01.PNG)
 
