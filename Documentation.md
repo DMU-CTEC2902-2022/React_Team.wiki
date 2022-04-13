@@ -2,7 +2,7 @@
 Here we have the documentation produced my the system analyst for use by the developers to create the system
 ## Project Documentation 
 ### Usecase
-![MvcUseCaseV2](https://user-images.githubusercontent.com/98946279/163184199-96ed3a06-969b-440a-a1b8-469181889d90.jpg)
+![Annotation 2022-04-13 210322](https://user-images.githubusercontent.com/98946279/163261188-9402ce10-5fbe-4569-966a-ca19afbd7e99.png)
 Use case diagram showing the interactions of the actors with the system. Here it is shown that Student user will be able to view courses available, then view what modules are part of each course. Users can also apply for available courses by registration on the website and then logging in  
 Admin staff will be able to manually add courses and the modules belonging to them, they will also be able to add staff members manually aswell as add adverts onto the pages.
 ### Class UML
