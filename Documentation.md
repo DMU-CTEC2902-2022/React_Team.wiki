@@ -12,5 +12,6 @@ UML depicting the classes,methods and attributes within the system.
 ### Navigation 
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/159504202-c4e13179-05b0-4660-8ae4-103ec7ba3dcd.png)
 ### ERD
-![MvcProjectERDv2](https://user-images.githubusercontent.com/98946279/163184250-5488d26a-3845-4fce-9fbf-464cb47d29ba.PNG)
-The ERD shows the relationshops between objects and the attributes contained within them 
+![MvcProjectERDv2](https://user-images.githubusercontent.com/98946279/163262376-c39501a8-fc1e-419a-9f0c-206808655f01.PNG)
+
+The ERD shows the relationships between objects and the attributes contained within them. The entity student contains a StundentID which is an integer used to uniquely identify users and is assigned when a student registers on the website; The student entity also contains the student email and Passwords attributes which are stored for student login purposes. The course entity contains the CourseNumber and Coursename, which will be displayed on the website for the user. The course module entity is contained within course entity as the modules make up the contents of the course.
