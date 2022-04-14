@@ -12,6 +12,7 @@ Admin staff will be able to manually add courses and the modules belonging to th
 ![MvcProjectUmlDraft ](https://user-images.githubusercontent.com/98946279/163462864-854593b1-e32e-424f-9f85-bd4ce87324ee.png)
 
 UML depicting the classes, methods and attributes within the system. Our system will consist of four main classes and their respective collection classes that will be used to store and potentially display certain parts of the data, such as displaying what staff member is assigned to which module.
+The Class course will have stored procedures to view available courses on the website. The student class will also have this function as well as one to add new students to the database once they have registered and applied for a course.
 
 ### Navigation 
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/163460092-c60cbaae-e197-4778-afd0-2580d1816746.png)
