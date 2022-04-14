@@ -9,9 +9,10 @@ At the end of development our group should have produced a web application capab
 Use case diagram showing the interactions of the actors with the system. Here it is shown that Student user will be able to view courses available, then view what modules are part of each course. Users can also apply for available courses by registration on the website and then logging in  
 Admin staff will be able to manually add courses and the modules belonging to them, they will also be able to add staff members manually as well as add adverts onto the pages.
 ### Class UML
-![ClassUML](https://user-images.githubusercontent.com/98946279/159789147-3d94257e-e3e7-4f86-a7d7-e7fe26c6e931.png)
+![MvcProjectUmlDraft ](https://user-images.githubusercontent.com/98946279/163462864-854593b1-e32e-424f-9f85-bd4ce87324ee.png)
 
-UML depicting the classes, methods and attributes within the system.
+UML depicting the classes, methods and attributes within the system. Our system will consist of four main classes and their respective collection classes that will be used to store and potentially display certain parts of the data, such as displaying what staff member is assigned to which module.
+
 ### Navigation 
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/163460092-c60cbaae-e197-4778-afd0-2580d1816746.png)
 The navigation graph is used to show the basic "happy path" users should follow to navigate and interact with the website. all users will start of on the home page as this is the set default starting page for the website.
