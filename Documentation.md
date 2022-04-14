@@ -9,7 +9,7 @@ At the end of development our group should have produced a web application capab
 Use case diagram showing the interactions of the actors with the system. Here it is shown that Student user will be able to view courses available, then view what modules are part of each course. Users can also apply for available courses by registration on the website and then logging in  
 Admin staff will be able to manually add courses and the modules belonging to them, they will also be able to add staff members manually as well as add adverts onto the pages.
 ### Class UML
-![MvcProjectUmlDraftV2 ](https://user-images.githubusercontent.com/98946279/163465818-cc24f6a2-d8ef-4bc1-9fea-042a289f96b4.PNG)
+![MvcProjectUmlDraftV4 ](https://user-images.githubusercontent.com/98946279/163469460-28f8720b-7e91-4524-b04c-a978aa806257.PNG)
 
 UML depicting the classes, methods and attributes within the system. Our system will consist of four main classes and their respective collection classes that will be used to store and potentially display certain parts of the data, such as displaying what staff member is assigned to which module.
 The Class course will have stored procedures to view available courses on the website. The student class will also have this function as well as one to add new students to the database once they have registered and applied for a course.
@@ -18,8 +18,7 @@ The Class course will have stored procedures to view available courses on the we
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/163460092-c60cbaae-e197-4778-afd0-2580d1816746.png)
 The navigation graph is used to show the basic "happy path" users should follow to navigate and interact with the website. all users will start of on the home page as this is the set default starting page for the website.
 ### ERD
-![MvcProjectERDv3](https://user-images.githubusercontent.com/98946279/163466835-f119f003-f597-4db5-ad6b-f11fb8742442.PNG)
-
+![MvcProjectERDv4](https://user-images.githubusercontent.com/98946279/163469407-09a85695-b068-45a0-aaba-3c8193398b21.PNG)
 The ERD shows the relationships between objects and the attributes contained within them. The entity student contains a StudentID which is an integer used to uniquely identify users and is assigned when a student registers on the website; The student entity also contains the student email and Passwords attributes which are stored for student login purposes. The course entity contains the CourseNumber and Coursename, which will be displayed on the website for the user. The course module entity is contained within course entity as the modules make up the contents of the course.
 
 ### Testing
