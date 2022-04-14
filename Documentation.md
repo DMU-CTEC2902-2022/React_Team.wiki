@@ -24,3 +24,7 @@ The ERD shows the relationships between objects and the attributes contained wit
 ### Testing
 our team ran tests methods through out the development of this application which have ended in success.
 ![image](https://user-images.githubusercontent.com/98946279/163470589-8b669983-0c0b-4b30-a05b-21fa00cf69ed.png)
+![image](https://user-images.githubusercontent.com/98946279/163471072-04fe4c90-6ca4-47fe-ae05-1cc0bfbd3369.png)
+![image](https://user-images.githubusercontent.com/98946279/163471179-18b6c14d-097f-4ed9-90b2-838f0992389f.png)
+
+
