@@ -22,3 +22,4 @@ The navigation graph is used to show the basic "happy path" users should follow 
 The ERD shows the relationships between objects and the attributes contained within them. The entity student contains a StudentID which is an integer used to uniquely identify users and is assigned when a student registers on the website; The student entity also contains the student email and Passwords attributes which are stored for student login purposes. The course entity contains the CourseID and Coursename, which will be displayed on the website for the user. The course module entity is contained within course entity as the modules make up the contents of the course.
 
 ### Testing
+![image](https://user-images.githubusercontent.com/98946279/163470589-8b669983-0c0b-4b30-a05b-21fa00cf69ed.png)
