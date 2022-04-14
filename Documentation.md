@@ -9,7 +9,7 @@ At the end of development our group should have produced a web application capab
 Use case diagram showing the interactions of the actors with the system. Here it is shown that Student user will be able to view courses available, then view what modules are part of each course. Users can also apply for available courses by registration on the website and then logging in  
 Admin staff will be able to manually add courses and the modules belonging to them, they will also be able to add staff members manually as well as add adverts onto the pages.
 ### Class UML
-![MvcProjectUmlDraft ](https://user-images.githubusercontent.com/98946279/163462864-854593b1-e32e-424f-9f85-bd4ce87324ee.png)
+![MvcProjectUmlDraft ](https://user-images.githubusercontent.com/98946279/163465065-93dc902f-911a-4d55-bd4a-38dad90beafe.png)
 
 UML depicting the classes, methods and attributes within the system. Our system will consist of four main classes and their respective collection classes that will be used to store and potentially display certain parts of the data, such as displaying what staff member is assigned to which module.
 The Class course will have stored procedures to view available courses on the website. The student class will also have this function as well as one to add new students to the database once they have registered and applied for a course.
