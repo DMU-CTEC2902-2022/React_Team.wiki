@@ -9,10 +9,9 @@ Use case diagram showing the interactions of the actors with the system. Here it
 Admin staff will be able to manually add courses and the modules belonging to them, they will also be able to add staff members manually as well as add adverts onto the pages.
 ### Class UML
 ![ClassUML](https://user-images.githubusercontent.com/98946279/159789147-3d94257e-e3e7-4f86-a7d7-e7fe26c6e931.png)
-
 UML depicting the classes, methods and attributes within the system.
 ### Navigation 
-![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/163459775-405f7ad9-d313-4723-87e0-af635fe0351f.png)
+![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/163460092-c60cbaae-e197-4778-afd0-2580d1816746.png)
 The navigation graph is used to show the basic "happy path" users should follow to navigate and interact with the website. all users will start of on the home page as this is the set default starting page for the website.
 ### ERD
 ![MvcProjectERDv2](https://user-images.githubusercontent.com/98946279/163262376-c39501a8-fc1e-419a-9f0c-206808655f01.PNG)
