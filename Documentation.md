@@ -18,7 +18,7 @@ The Class course will have stored procedures to view available courses on the we
 ![MVCprojectUInav](https://user-images.githubusercontent.com/98946279/163460092-c60cbaae-e197-4778-afd0-2580d1816746.png)
 The navigation graph is used to show the basic "happy path" users should follow to navigate and interact with the website. all users will start of on the home page as this is the set default starting page for the website.
 ### ERD
-![MvcProjectERDv2](https://user-images.githubusercontent.com/98946279/163262376-c39501a8-fc1e-419a-9f0c-206808655f01.PNG)
+![MvcProjectERDv3](https://user-images.githubusercontent.com/98946279/163466835-f119f003-f597-4db5-ad6b-f11fb8742442.PNG)
 
 The ERD shows the relationships between objects and the attributes contained within them. The entity student contains a StudentID which is an integer used to uniquely identify users and is assigned when a student registers on the website; The student entity also contains the student email and Passwords attributes which are stored for student login purposes. The course entity contains the CourseNumber and Coursename, which will be displayed on the website for the user. The course module entity is contained within course entity as the modules make up the contents of the course.
 
