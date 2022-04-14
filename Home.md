@@ -14,8 +14,8 @@ are required to interact with their GitHub Repositories.
 developers. The first thing is to retrieve the requirements from the brief and add them to your 
 team’s repository, which will be created once the groups are finalised.
 
-##Project vision
-At the end of development our group should have produced a web application capable of presenting general information about the college as courses and modules available 
+## Project vision
+At the end of development our group should have produced a web application capable of presenting general information about the college such as courses and modules available; it will also allow them to register on the website with an email and password at which point they will be allowed to log in and apply to their course of choice. College staff will also be able to log into their own accounts to view what modules they are assigned to. Admin staff will be able to add adverts onto the pages, as well as manually add staff accounts onto the DB for added security as their accounts will have additional permissions. 
 
 ## Related finished projects
 * <a href="https://www.buckscollegegroup.ac.uk/computing-and-it" target="_blank">Example 1</a>
