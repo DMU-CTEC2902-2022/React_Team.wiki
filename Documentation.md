@@ -2,6 +2,7 @@
 Here we have the documentation produced by the system analyst for use by the developers to create the system
 ## Project Documentation 
 ### System vision
+At the end of development our group should have produced a web application capable of presenting general information about the college such as courses and modules available; it will also allow them to register on the website with an email and password at which point they will be allowed to log in and apply to their course of choice. College staff will also be able to log into their own accounts to view what modules they are assigned to. Admin staff will be able to add adverts onto the pages, as well as manually add staff accounts onto the DB for added security as their accounts will have additional permissions.
 
 ### Usecase
 ![Annotation 2022-04-13 210322](https://user-images.githubusercontent.com/98946279/163261188-9402ce10-5fbe-4569-966a-ca19afbd7e99.png)
