@@ -13,7 +13,6 @@
 
 ### My work to do:
 * Create design and structure for Home/About/Contact Us Pages
-* Established connection to the DB and maintain it
 * Create a page to populate all the data about courses
 
 ### Responsibilities
