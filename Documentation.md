@@ -1,5 +1,5 @@
 # Welcome to Documentation page
-Here we have the documentation produced my the system analyst for use by the developers to create the system
+Here we have the documentation produced by the system analyst for use by the developers to create the system
 ## Project Documentation 
 ### System vision
 ### Usecase
