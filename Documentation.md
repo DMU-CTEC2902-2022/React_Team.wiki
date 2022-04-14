@@ -2,6 +2,7 @@
 Here we have the documentation produced by the system analyst for use by the developers to create the system
 ## Project Documentation 
 ### System vision
+
 ### Usecase
 ![Annotation 2022-04-13 210322](https://user-images.githubusercontent.com/98946279/163261188-9402ce10-5fbe-4569-966a-ca19afbd7e99.png)
 Use case diagram showing the interactions of the actors with the system. Here it is shown that Student user will be able to view courses available, then view what modules are part of each course. Users can also apply for available courses by registration on the website and then logging in  
